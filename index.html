@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopp Mobbing in der Schule | Infos & Prävention</title>
+  <!-- Google Fonts und Font Awesome für das Design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f4f6fc;
+      color: #1e2b3a;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      letter-spacing: -0.5px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      color: #0b2b40;
+      border-left: 8px solid #e63946;
+      padding-left: 1rem;
+      margin: 2rem 0 1.5rem 0;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      color: #1d3557;
+      margin-top: 1rem;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #1d3557 0%, #2a4d6e 100%);
+      color: white;
+      padding: 3rem 0;
+      text-align: center;
+      border-bottom: 8px solid #e63946;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 750px;
+      margin: 1rem auto 0;
+      opacity: 0.9;
+    }
+
+    .hero i {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      color: #ffcdb2;
+    }
+
+    /* Sektionen */
+    .section {
+      background: white;
+      border-radius: 32px 32px 32px 32px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .card {
+      flex: 1 1 280px;
+      background: #f9faff;
+      border-radius: 24px;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border: 1px solid #e0e7f0;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 25px -5px rgba(0, 30, 60, 0.15);
+      border-color: #a8c0d0;
+    }
+
+    .card i {
+      font-size: 3rem;
+      color: #e63946;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      text-align: left;
+      color: #2c3e50;
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #e63946;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Bild für physische Gewalt (Illustration) */
+    .img-physical {
+      background: #caf0f8;
+      padding: 1rem;
+      border-radius: 50%;
+    }
+
+    .media-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      margin: 2.5rem 0;
+    }
+
+    .media-text {
+      flex: 1 1 300px;
+    }
+
+    .media-video {
+      flex: 1 1 400px;
+      text-align: center;
+    }
+
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 18px 30px -8px rgba(0,40,80,0.3);
+      background: #000;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .prevention-highlight {
+      background: #e9f0fa;
+      border-radius: 28px;
+      padding: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #e63946;
+      color: white;
+      font-weight: 600;
+      padding: 0.9rem 2.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      letter-spacing: 0.3px;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      margin-top: 1rem;
+      box-shadow: 0 6px 14px rgba(230, 57, 70, 0.35);
+    }
+
+    .btn:hover {
+      background-color: #b71c2c;
+      transform: scale(1.02);
+      box-shadow: 0 10px 18px rgba(190, 30, 45, 0.4);
+    }
+
+    .btn i {
+      margin-right: 8px;
+    }
+
+    footer {
+      background: #0b2b40;
+      color: #e0e7f0;
+      padding: 3rem 0 2rem;
+      margin-top: 4rem;
+      text-align: center;
+      border-top: 6px solid #e63946;
+    }
+
+    footer a {
+      color: #f9c74f;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .numero-vert {
+      background: #1e4a6d;
+      color: white;
+      font-size: 1.8rem;
+      font-weight: 700;
+      padding: 1rem 2rem;
+      border-radius: 60px;
+      display: inline-block;
+      margin: 1rem 0;
+    }
+
+    .img-emoji {
+      font-size: 3.5rem;
+      line-height: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.8rem; }
+      .hero i { font-size: 3rem; }
+      .card { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <i class="fas fa-shield-alt"></i>
+    <h1>Mobbing in der Schule · Gemeinsam handeln</h1>
+    <p>Verstehen, erkennen, reagieren. Information ist die erste Waffe gegen Gewalt.</p>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Einleitung: Das Problem -->
+  <section class="section">
+    <h2>Das Problem: Ein stilles Übel</h2>
+    <div class="media-block">
+      <div class="media-text">
+        <p style="font-size: 1.2rem; font-weight: 600; color: #1d3557;">1 von 10 Schülern ist in Frankreich von Mobbing in der Schule betroffen. Die Folgen können verheerend sein: Schulabbruch, Depressionen, Verlust des Selbstwertgefühls. Doch niemand sollte das schweigend ertragen müssen.</p>
+        <p>Mobbing in der Schule bedeutet wiederholte Gewalt, körperlich oder verbal, zwischen einem oder mehreren Schülern und einem Opfer, das sich nicht wehren kann. Es beruht auf einem Machtungleichgewicht. Durch Information und Prävention können wir diesen Kreislauf durchbrechen. Entdecken Sie unten die verschiedenen Formen, die es annehmen kann, denn sie zu erkennen bedeutet bereits, sie bekämpfen zu können.</p>
+        <a href="#" class="btn"><i class="fas fa-phone-alt"></i> Hilfstelefon 116 111</a>
+      </div>
+      <div class="media-video">
+        <!-- Symbolisches Bild -->
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Kinder in der Schule, die solidarisch sind" style="max-width:100%; border-radius: 28px; box-shadow: 0 16px 28px rgba(0,0,0,0.1);">
+        <p style="margin-top: 0.8rem; font-style: italic; color: #4a5b6e;">Gemeinsam können wir das Bewusstsein verändern.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Die verschiedenen Formen von Mobbing (Karten + Bilder) -->
+  <section class="section">
+    <h2>Die verschiedenen Formen von Mobbing</h2>
+    <div class="card-container">
+      
+      <!-- Karte 1: Verbale Gewalt -->
+      <div class="card">
+        <i class="fas fa-comment-dots"></i>
+        <img src="mots.jpg" alt="Zeichnung Spott" style="width: 100px; height: auto; border-radius: 16px;">
+        <h3>Worte, die verletzen</h3>
+        <p><strong>Beleidigungen, Spott, erniedrigende Spitznamen, Drohungen.</strong> Das ist die häufigste Form. Sie zielt darauf ab, herabzusetzen und zu isolieren. Die ständigen Wiederholungen zerstören das Selbstvertrauen. Diese Gewalt findet oft im Klassenzimmer, auf dem Schulhof, aber auch per Nachricht statt.</p>
+      </div>
+      
+      <!-- Karte 2: Körperliche Gewalt -->
+      <div class="card">
+        <i class="fas fa-fist-raised"></i>
+        <img src="violence.jpg" alt="Stopp körperliche Gewalt" style="width: 100px; border-radius: 16px;">
+        <h3>Körperliche Gewalt</h3>
+        <p><strong>Schläge, Schubsen, Beinstellen, Zerstören persönlicher Gegenstände.</strong> Körperliche Gewalt ist sichtbar, wird aber oft vor Erwachsenen versteckt. Sie kann mit "Spaß"-Aktionen beginnen und sich dann verstärken. Sie hinterlässt Spuren und ein dauerhaftes Gefühl der Unsicherheit.</p>
+      </div>
+      
+      <!-- Karte 3: Cybermobbing -->
+      <div class="card">
+        <i class="fas fa-laptop"></i>
+        <img src="cyber.jpg" alt="Cybermobbing" style="width: 100px; border-radius: 16px;">
+        <h3>Cybermobbing</h3>
+        <p><strong>Beleidigende Nachrichten, Verbreitung von Gerüchten, erniedrigende Fotos/Videos in sozialen Netzwerken (Snapchat, TikTok, Instagram…).</strong> Der Täter kann sich hinter einem anonymen Konto verstecken. Die Gewalt hört nie auf, sie dringt in die Privatsphäre ein und kann Tausende von Zeugen erreichen. 24 Stunden am Tag fühlen sich die Opfer in die Enge getrieben.</p>
+      </div>
+    </div>
+
+    <!-- Zusätzliche Info -->
+    <div style="margin-top: 2.2rem; background: #d0e2f2; padding: 1.5rem; border-radius: 40px; text-align: center;">
+      <p style="font-size: 1.2rem;"><i class="fas fa-exclamation-triangle" style="color:#c92a2a;"></i> Diese drei Formen treten oft gemeinsam auf. Cybermobbing ist häufig die Fortsetzung der verbalen oder körperlichen Gewalt in der Schule.</p>
+    </div>
+  </section>
+
+  <!-- Bereich Prävention und visuelle Ressourcen -->
+  <section class="prevention-highlight">
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+      <div style="flex:1; min-width: 250px;">
+        <h2 style="border-left-color: #0f4c5c; margin-top: 0;">Prävention: Alle sind betroffen</h2>
+        <p style="font-size: 1.1rem;">Mobbing ist kein Schicksal. Präventionsprogramme in der Schule, Schülerbotschafter "Stopp Mobbing" und die Ausbildung von Erwachsenen können diese Gewalt reduzieren.</p>
+        <p> <i class="fas fa-heart" style="color:#e63946;"></i> <strong>Schüler als Botschafter</strong>: Jugendliche, die geschult werden, um Gleichaltrige zu erkennen und zu unterstützen. <br>
+           <i class="fas fa-chalkboard-teacher"></i> <strong>Pädagogische Teams</strong>: Es gibt Interventionsprotokolle (z.B. die Pikas-Methode).</p>
+      </div>
+      <div style="flex:0 0 200px; text-align: center;">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-1.2.1&auto=format&fit=crop&w=750&q=80" alt="Lächelnde Schüler" style="width:100%; border-radius: 24px; box-shadow: 0 12px 20px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem;">👫 Eine Schule mit Fürsorge ist möglich</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Einfache Infografik zu den Formen (visueller Bonus) -->
+  <section class="section">
+    <h2>Die Gesichter von Mobbing</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-around;">
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">🗣️</span><br>Beleidigungen / Spott</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">👊</span><br>Körperliche Gewalt</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">📱</span><br>Soziale Netzwerke</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">📸</span><br>Geklaute Fotos/Videos</div>
+      <div style="text-align: center; flex:1 1 150px;"><span class="img-emoji">🔇</span><br>Ausschluss</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <i class="fas fa-hand-holding-heart" style="font-size: 3rem; color: #f9c74f; margin-bottom: 1rem;"></i>
+    <p style="font-size: 1.3rem; font-weight: 600;">Niemand sollte Mobbing erleiden müssen. Informieren bedeutet schützen.</p>
+    <div class="numero-vert">
+      <i class="fas fa-phone"></i> 116 111 <span style="font-size: 1.2rem; display: block;">Kostenloses, anonymes und vertrauliches Hilfstelefon</span>
+    </div>
+    <p>Informations- und Präventionsseite zu Mobbing in der Schule | <a href="#">Impressum</a> | © 2025 - Alle Rechte vorbehalten</p>
+    <p>Die verwendeten Bilder sind lizenzfrei (Pixabay, Unsplash) oder dienen der Illustration.</p>
+  </div>
+</footer>
+
+<!-- Kleines Skript für Barrierefreiheit oder Komfort -->
+<script>
+  // Ein einfaches Skript, um den Hilfstelefon-Button anklickbar zu machen
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      if(btn.getAttribute('href') === '#') {
+        e.preventDefault();
+        alert('📞 Sie können die 116 111 (kostenlos) anrufen oder die Website www.nummergegenkummer.de besuchen.');
+      }
+    });
+  });
+</script>
+</body>
+</html>
